@@ -1,0 +1,19 @@
+
+# --- Core ---
+transformers==4.55.3
+sentence-transformers==2.6.0
+faiss-cpu==1.8.0.post1         # FAISS CPU (Windows-friendly)
+langchain-community==0.3.27
+langchain-huggingface==0.1.2   # évite les warnings dépréciation
+accelerate>=0.27.0
+einops>=0.7.0
+
+# --- App & Tracking ---
+streamlit==1.37.1
+mlflow==2.16.2
+uvicorn==0.30.6
+fastapi==0.115.0
+
+# --- Utils ---
+requests>=2.32.0
+orjson>=3.10.0

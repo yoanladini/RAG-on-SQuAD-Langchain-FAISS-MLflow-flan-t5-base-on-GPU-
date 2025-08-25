@@ -1,0 +1,31 @@
+{
+  "query": "Cite some institutes devoted to research",
+  "answer": "[1]",
+  "prompt": "You are a helpful assistant. Use only the following context to answer the question.\n\nContext:\n[1] (title: Institute_of_technology)\nIn several countries, like Germany, the Netherlands, Switzerland and Turkey, institutes of technology and polytechnics are institutions of higher education, and have been accredited to award academic degrees and doctorates. Famous examples are the Istanbul Technical University, ETH Zurich, İYTE, Delft University of Technology and RWTH Aachen, all considered universities.[citation needed]\n\n[2] (title: Portugal)\nAmong the largest non-state-run research institutions in Portugal are the Instituto Gulbenkian de Ciência and the Champalimaud Foundation, a neuroscience and oncology research centre, which in addition awards every year one of the highest monetary prizes of any science prize in the world. A number of both national and multinational high-tech and industrial companies, are also responsible for research and development projects. One of the oldest learned societies of Portugal is the Sciences Academy of Lisbon, founded in 1779.\n\n[3] (title: New_York_City)\nMuch of the scientific research in the city is done in medicine and the life sciences. New York City has the most post-graduate life sciences degrees awarded annually in the United States, with 127 Nobel laureates having roots in local institutions as of 2004; while in 2012, 43,523 licensed physicians were practicing in New York City. Major biomedical research institutions include Memorial Sloan–Kettering Cancer Center, Rockefeller University, SUNY Downstate Medical Center, Albert Einstein College of Medicine, Mount Sinai School of Medicine, and Weill Cornell Medical College, being joined by the Cornell University/Technion-Israel Institute of Technology venture on Roosevelt Island.\n\n[4] (title: Portugal)\nScientific and technological research activities in Portugal are mainly conducted within a network of R&D units belonging to public universities and state-managed autonomous research institutions like the INETI – Instituto Nacional de Engenharia, Tecnologia e Inovação and the INRB – Instituto Nacional dos Recursos Biológicos. The funding and management of this research system is mainly conducted under the authority of the Ministry of Science, Technology and Higher Education (MCTES) itself and the MCTES's Fundação para a Ciência e Tecnologia (FCT). The largest R&D units of the public universities by volume of research grants and peer-reviewed publications, include biosciences research institutions like the Instituto de Medicina Molecular, the Centre for Neuroscience and Cell Biology, the IPATIMUP, the Instituto de Biologia Molecular e Celular and the Abel Salazar Biomedical Sciences Institute.\n\nQuestion: Cite some institutes devoted to research\nAnswer in one or two concise sentences.",
+  "contexts_meta": [
+    {
+      "rank": 1,
+      "title": "Institute_of_technology",
+      "pid": 1801,
+      "chunk_len": 390
+    },
+    {
+      "rank": 2,
+      "title": "Portugal",
+      "pid": 989,
+      "chunk_len": 529
+    },
+    {
+      "rank": 3,
+      "title": "New_York_City",
+      "pid": 705,
+      "chunk_len": 690
+    },
+    {
+      "rank": 4,
+      "title": "Portugal",
+      "pid": 988,
+      "chunk_len": 905
+    }
+  ]
+}

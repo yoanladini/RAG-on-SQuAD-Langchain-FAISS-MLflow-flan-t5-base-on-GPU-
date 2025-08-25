@@ -1,0 +1,31 @@
+{
+  "query": "Who was the director of the science museum at Notre Dame  around 1870?",
+  "answer": "Father Joseph Carrier",
+  "prompt": "You are a helpful assistant. Use only the following context to answer the question.\n\nContext:\n[1] (title: Paris)\nParis hosts one of the largest science museums in Europe, the Cité des Sciences et de l'Industrie at La Villette. The National Museum of Natural History, on the Left Bank, is famous for its dinosaur artefacts, mineral collections, and its Gallery of Evolution. The military history of France, from the Middle Ages to World War II, is vividly presented by displays at the Musée de l'Armée at Les Invalides, near the tomb of Napoleon. In addition to the national museums, run by the French Ministry of Culture, the City of Paris operates 14 museums, including the Carnavalet Museum on the history of Paris; Musée d'Art Moderne de la Ville de Paris; Palais de Tokyo; the House of Victor Hugo and House of Balzac, and the Catacombs of Paris. There are also notable private museums; The Contemporary Art museum of the Louis Vuitton Foundation, designed by architect Frank Gehry, opened in October 2014 in the Bois de Boulogne.\n\n[2] (title: University_of_Notre_Dame)\nThe Rev. John J. Cavanaugh, C.S.C. served as president from 1946 to 1952. Cavanaugh's legacy at Notre Dame in the post-war years was devoted to raising academic standards and reshaping the university administration to suit it to an enlarged educational mission and an expanded student body and stressing advanced studies and research at a time when Notre Dame quadrupled in student census, undergraduate enrollment increased by more than half, and graduate student enrollment grew fivefold. Cavanaugh also established the Lobund Institute for Animal Studies and Notre Dame's Medieval Institute. Cavanaugh also presided over the construction of the Nieuwland Science Hall, Fisher Hall, and the Morris Inn, as well as the Hall of Liberal Arts (now O'Shaughnessy Hall), made possible by a donation from I.A. O'Shaughnessy, at the time the largest ever made to an American Catholic university. Cavanaugh also established a system of advisory councils at the university, which continue today and are vital to the university's governance and development\n\n[3] (title: University_of_Notre_Dame)\nFather Joseph Carrier, C.S.C. was Director of the Science Museum and the Library and Professor of Chemistry and Physics until 1874. Carrier taught that scientific research and its promise for progress were not antagonistic to the ideals of intellectual and moral culture endorsed by the Church. One of Carrier's students was Father John Augustine Zahm (1851–1921) who was made Professor and Co-Director of the Science Department at age 23 and by 1900 was a nationally prominent scientist and naturalist. Zahm was active in the Catholic Summer School movement, which introduced Catholic laity to contemporary intellectual issues. His book Evolution and Dogma (1896) defended certain aspects of evolutionary theory as true, and argued, moreover, that even the great Church teachers Thomas Aquinas and Augustine taught something like it. The intervention of Irish American Catholics in Rome prevented Zahm's censure by the Vatican. In 1913, Zahm and former President Theodore Roosevelt embarked on a major expedition through the Amazon.\n\n[4] (title: University_of_Notre_Dame)\nThe University of Notre Dame du Lac (or simply Notre Dame /ˌnoʊtərˈdeɪm/ NOH-tər-DAYM) is a Catholic research university located adjacent to South Bend, Indiana, in the United States. In French, Notre Dame du Lac means \"Our Lady of the Lake\" and refers to the university's patron saint, the Virgin Mary. The main campus covers 1,250 acres in a suburban setting and it contains a number of recognizable landmarks, such as the Golden Dome, the \"Word of Life\" mural (commonly known as Touchdown Jesus), and the Basilica.\n\nQuestion: Who was the director of the science museum at Notre Dame  around 1870?\nAnswer in one or two concise sentences.",
+  "contexts_meta": [
+    {
+      "rank": 1,
+      "title": "Paris",
+      "pid": 14211,
+      "chunk_len": 921
+    },
+    {
+      "rank": 2,
+      "title": "University_of_Notre_Dame",
+      "pid": 23,
+      "chunk_len": 1047
+    },
+    {
+      "rank": 3,
+      "title": "University_of_Notre_Dame",
+      "pid": 10,
+      "chunk_len": 1033
+    },
+    {
+      "rank": 4,
+      "title": "University_of_Notre_Dame",
+      "pid": 38,
+      "chunk_len": 517
+    }
+  ]
+}

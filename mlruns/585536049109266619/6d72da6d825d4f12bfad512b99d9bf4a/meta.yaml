@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Polytechnique%20Montreal/RagMiniprojet/mlruns/585536049109266619/6d72da6d825d4f12bfad512b99d9bf4a/artifacts
+end_time: 1755799366859
+entry_point_name: ''
+experiment_id: '585536049109266619'
+lifecycle_stage: active
+run_id: 6d72da6d825d4f12bfad512b99d9bf4a
+run_name: RAG-QA
+run_uuid: 6d72da6d825d4f12bfad512b99d9bf4a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755799366761
+status: 3
+tags: []
+user_id: Yoan
